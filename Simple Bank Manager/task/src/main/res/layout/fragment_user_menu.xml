@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingHorizontal="@dimen/space_L"
+    tools:context=".UserMenuFragment">
+
+    <TextView
+        android:id="@+id/userMenuWelcomeTextView"
+        style="@style/TextAppearance.Material3.TitleLarge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="@dimen/space_XS" />
+
+    <Button
+        android:id="@+id/userMenuViewBalanceButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/space_XS"
+        android:text="@string/btn_view_balance_text" />
+
+    <Button
+        android:id="@+id/userMenuTransferFundsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/space_XS"
+        android:text="@string/btn_transfer_funds_text" />
+
+    <Button
+        android:id="@+id/userMenuExchangeCalculatorButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/space_XS"
+        android:text="@string/btn_calculate_exchange_text" />
+
+    <Button
+        android:id="@+id/userMenuPayBillsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/space_XS"
+        android:text="@string/btn_pay_bills_text" />
+
+</androidx.appcompat.widget.LinearLayoutCompat>

@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Simple Bank Manager</string>
+    <string name="login_username_hint">username</string>
+    <string name="login_password_hint">password</string>
+    <string name="btn_log_in_text">log in</string>
+    <string name="logged_in_message">logged in</string>
+    <string name="invalid_credentials_message">invalid credentials</string>
+    <string name="welcome_username_text">Welcome %1$s</string>
+    <string name="btn_view_balance_text">view balance</string>
+    <string name="btn_transfer_funds_text">transfer funds</string>
+    <string name="btn_calculate_exchange_text">calculate exchange</string>
+    <string name="btn_pay_bills_text">pay bills</string>
+    <string name="balance_title">Balance:</string>
+    <string name="account_number_hint">Account number</string>
+    <string name="transfer_enter_amount_hint">Enter amount</string>
+    <string name="btn_transfer_text">TRANSFER</string>
+
+    <string name="account_error">Invalid account number</string>
+    <string name="amount_error">Invalid amount</string>
+    <string name="not_enough_funds_to_transfer">Not enough funds to transfer $%1$s</string>
+    <string name="transferred_to_account">Transferred $%1$s to account %2$s</string>
+    <string name="convert_from_title">convert from</string>
+    <string name="convert_to_title">convert to</string>
+
+    <string-array name="currencies">
+        <item>EUR</item>
+        <item>GBP</item>
+        <item>USD</item>
+    </string-array>
+
+    <string name="exchange_enter_amount_hint">Enter amount</string>
+    <string name="calculate_text_btn">calculate</string>
+    <string name="display_result">%1$s%2$s = %3$s%4$s</string>
+    <string name="balance_text">$%1$s</string>
+    <string name="cannot_convert_to_same_currency">Cannot convert to same currency</string>
+    <string name="pay_bills_enter_code_hint">Enter code</string>
+    <string name="pay_bills_btn_show_bill_info_text">Show bill info</string>
+    <string name="alert_error_title">Error</string>
+    <string name="alert_wrong_code_message">Wrong code</string>
+    <string name="alert_ok_btn">Ok</string>
+    <string name="alert_not_enough_funds_message">Not enough funds</string>
+    <string name="alert_bill_info_title">Bill info</string>
+    <string name="name_billcode_amount_message">Name: %1$s\nBillCode: %2$s\nAmount: $%3$s</string>
+    <string name="confirm_btn">Confirm</string>
+    <string name="payment_successful">Payment for bill %1$s, was successful</string>
+    <string name="cancel_btn">Cancel</string>
+    <string name="exchange_enter_amount">Enter amount</string>
+
+</resources>

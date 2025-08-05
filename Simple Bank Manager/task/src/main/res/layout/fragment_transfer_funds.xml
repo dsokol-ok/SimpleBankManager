@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/space_L"
+    tools:context=".TransferFundsFragment">
+
+    <EditText
+        android:id="@+id/transferFundsAccountEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints="false"
+        android:gravity="center"
+        android:hint="@string/account_number_hint"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/transferFundsAmountEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:autofillHints="false"
+        android:gravity="center"
+        android:hint="@string/transfer_enter_amount_hint"
+        android:inputType="numberDecimal" />
+
+    <Button
+        android:id="@+id/transferFundsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_transfer_text" />
+
+</androidx.appcompat.widget.LinearLayoutCompat>

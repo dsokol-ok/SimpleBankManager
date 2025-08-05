@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="space_XL">32dp</dimen>
+    <dimen name="space_L">20dp</dimen>
+    <dimen name="space_XS">8dp</dimen>
+</resources>
